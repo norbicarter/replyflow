@@ -5,7 +5,7 @@ export default function Navbar() {
     <header className="border-b border-slate-200 bg-white/80 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
         <div className="text-2xl font-black text-slate-900">
-          Reply<span className="text-orange-500">Flow</span>
+          Market<span className="text-orange-500">Help</span>
         </div>
 
         <nav className="hidden gap-10 md:flex">

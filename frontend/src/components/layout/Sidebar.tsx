@@ -23,7 +23,7 @@ export default function Sidebar() {
   return (
     <aside className="flex min-h-screen w-72 flex-col border-r border-slate-200 bg-white p-6">
       <div className="text-3xl font-black">
-        Reply<span className="text-orange-500">Flow</span>
+        Market<span className="text-orange-500">Help</span>
       </div>
 
       <nav className="mt-10 flex-1 space-y-2">

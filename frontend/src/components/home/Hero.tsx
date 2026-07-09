@@ -56,7 +56,7 @@ export default function Hero() {
                 </h3>
 
                 <p className="text-slate-500">
-                  ReplyFlow
+                  MarketHelp
                 </p>
 
               </div>
