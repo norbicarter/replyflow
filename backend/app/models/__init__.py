@@ -1,0 +1,1 @@
+from app.models.allegro_account import AllegroAccount

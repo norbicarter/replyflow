@@ -1,23 +1,23 @@
 from fastapi import FastAPI
 
-from app.core.database import Base, engine
-
-# IMPORT MODELI
-from app.models.user import User
-from app.models.allegro_account import AllegroAccount
-
-Base.metadata.create_all(bind=engine)
+from app.routers.accounts import router as accounts_router
+from app.routers.allegro import router as allegro_router
 
 app = FastAPI(
-    title="ReplyFlow API",
+    title="MarketHelp API",
     version="0.1.0",
 )
+
+# Routers
+app.include_router(accounts_router)
+app.include_router(allegro_router)
 
 
 @app.get("/")
 def root():
     return {
-        "application": "ReplyFlow",
+        "application": "MarketHelp",
+        "version": "0.1.0",
         "status": "online",
     }
 
